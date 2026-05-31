@@ -1,0 +1,8 @@
+# Vibranium Sample URL List
+# Lines starting with # are ignored
+
+https://google.com
+https://github.com
+http://192.168.1.1/login
+https://bit.ly/3xTest
+https://stackoverflow.com

@@ -1,0 +1,16 @@
+google.com
+youtube.com
+github.com
+microsoft.com
+apple.com
+amazon.com
+facebook.com
+twitter.com
+linkedin.com
+wikipedia.com
+stackoverflow.com
+reddit.com
+instagram.com
+whatsapp.com
+gmail.com
+ 

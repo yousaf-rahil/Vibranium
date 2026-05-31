@@ -1,0 +1,36 @@
+# ============================================================
+# VIBRANIUM — Test URL Dataset
+# ============================================================
+# Categories:
+#   [SAFE]        — Known legitimate sites
+#   [SUSPICIOUS]  — Dummy phishing-style patterns
+#   [IP]          — IP address instead of domain
+#   [LONG]        — Suspiciously long URLs with keywords
+#   [HTTP]        — No HTTPS (unencrypted)
+# ============================================================
+
+# --- SAFE (should score 0-19) ---
+https://google.com
+https://github.com
+https://stackoverflow.com
+https://wikipedia.org
+https://linkedin.com
+
+# --- SUSPICIOUS dummy examples (should score 20+) ---
+https://secure-login-verify.example-test.com/account/confirm
+https://paypal-update-billing.example-test.com/wallet/signin
+https://amazon-security-alert.example-test.com/verify/password
+https://apple-id-locked.example-test.com/login/update
+https://banking-secure-confirm.example-test.com/account/signin
+
+# --- IP address URLs (should flag +25) ---
+http://192.168.1.1/admin/login
+http://10.0.0.1/phishing/steal-credentials
+
+# --- Very long URLs with suspicious keywords (should score 20+) ---
+https://example-test.com/account/login/verify/confirm/update/password/reset/secure/banking/signin/wallet/paypal/amazon
+https://totally-not-suspicious-test.com/login?redirect=https://evil.com&token=abc123&session=xyz&verify=true&confirm=yes&update=now
+
+# --- HTTP only — no HTTPS (should flag +20) ---
+http://login-test.example-nossl.com/signin
+http://banking-test.example-nossl.com/account

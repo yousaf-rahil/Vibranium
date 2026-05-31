@@ -1,0 +1,26 @@
+[2026-05-31 14:08:38] | SCORE: 0 | RATING: SAFE | URL: https://portal.honhaarjawan.pk/enrollments
+[2026-05-31 14:18:24] | SCORE: 0 | RATING: SAFE | URL: https://www.google.com
+[2026-05-31 14:44:32] | SCORE: 45 | RATING: MEDIUM RISK | URL: https://www.tryhackme.com
+[2026-05-31 14:49:01] | SCORE: 45 | RATING: MEDIUM RISK | URL: https://www.TryHackMe.com
+[2026-05-31 14:52:37] | SCORE: 65 | RATING: MEDIUM RISK | URL: http://www.TryHackMe.com
+[2026-05-31 14:55:59] | SCORE: 0 | RATING: SAFE | URL: https://tryhackme.com
+[2026-05-31 19:59:34] | SCORE: 0 | RATING: SAFE | URL: https://tryhackme.com
+[2026-05-31 20:02:07] | SCORE: 20 | RATING: LOW RISK | URL: http://portal.riphahfsd.edu.pk/index
+[2026-05-31 20:06:43] | SCORE: 15 | RATING: SAFE | URL: https://facebook.com
+[2026-06-01 00:42:35] | SCORE: 0 | RATING: SAFE | URL: https://tryhackme.com
+[2026-06-01 00:55:50] | SCORE: 15 | RATING: SAFE | URL: https://google.com
+[2026-06-01 00:56:07] | SCORE: 0 | RATING: SAFE | URL: https://github.com
+[2026-06-01 00:56:25] | SCORE: 0 | RATING: SAFE | URL: https://stackoverflow.com
+[2026-06-01 00:56:42] | SCORE: 0 | RATING: SAFE | URL: https://wikipedia.org
+[2026-06-01 00:56:59] | SCORE: 15 | RATING: SAFE | URL: https://linkedin.com
+[2026-06-01 00:57:17] | SCORE: 20 | RATING: LOW RISK | URL: https://secure-login-verify.example-test.com/account/confirm
+[2026-06-01 00:57:34] | SCORE: 20 | RATING: LOW RISK | URL: https://paypal-update-billing.example-test.com/wallet/signin
+[2026-06-01 00:57:51] | SCORE: 20 | RATING: LOW RISK | URL: https://amazon-security-alert.example-test.com/verify/password
+[2026-06-01 00:58:08] | SCORE: 20 | RATING: LOW RISK | URL: https://apple-id-locked.example-test.com/login/update
+[2026-06-01 00:58:26] | SCORE: 20 | RATING: LOW RISK | URL: https://banking-secure-confirm.example-test.com/account/signin
+[2026-06-01 00:58:43] | SCORE: 75 | RATING: HIGH RISK - Likely Malicious | URL: http://192.168.1.1/admin/login
+[2026-06-01 00:59:00] | SCORE: 55 | RATING: MEDIUM RISK | URL: http://10.0.0.1/phishing/steal-credentials
+[2026-06-01 00:59:17] | SCORE: 40 | RATING: MEDIUM RISK | URL: https://example-test.com/account/login/verify/confirm/update/password/reset/secure/banking/signin/wallet/paypal/amazon
+[2026-06-01 00:59:34] | SCORE: 65 | RATING: MEDIUM RISK | URL: https://totally-not-suspicious-test.com/login?redirect=https://evil.com&token=abc123&session=xyz&verify=true&confirm=yes&update=now
+[2026-06-01 00:59:51] | SCORE: 40 | RATING: MEDIUM RISK | URL: http://login-test.example-nossl.com/signin
+[2026-06-01 01:00:08] | SCORE: 40 | RATING: MEDIUM RISK | URL: http://banking-test.example-nossl.com/account
